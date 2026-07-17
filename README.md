@@ -1,4 +1,4 @@
-# Day 13: Learning Rate and Optimizer Tuning with CIFAR-10
+Learning Rate and Optimizer Tuning with CIFAR-10
 
 ## Overview
 
